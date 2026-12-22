@@ -19,9 +19,9 @@ Here are some ideas to get you started:
 
 <table align="center"><tr><td align="center">
 
-[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=pbek&show_icons=true&theme=dark&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/pbek)
+[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=pbek&show_icons=true&theme=dark&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/pbek#gh-dark-mode-only)
 
-[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=pbek&show_icons=true&theme=default&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/pbek)
+[![My GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=pbek&show_icons=true&theme=default&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&include_all_commits=true&count_private=true)](https://github.com/pbek#gh-light-mode-only)
 
 </td>
 <td align="center">
